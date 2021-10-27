@@ -13,6 +13,10 @@
 ## Setting Up the Raspberry PI
 
 1. Install a fresh instance of the "Raspberry Pi OS Lite" image to an SD card which can be found here [here](https://www.raspberrypi.com/software/operating-systems/)
-2. Install lirc through the apt-get package manager
-`sudo apt-get update`
-`sudo apt-get install lirc`
+2. Set up SSH on the PI
+3. Set up WIFI on the PI
+4. Install lirc through the apt-get package manager
+```
+sudo apt-get update
+sudo apt-get install lirc
+```
