@@ -1,0 +1,18 @@
+# Zapper - Getting Started
+
+**This page is a work in progress. Don't expect complete or correct information for getting started**
+
+## Parts List
+
+- [Raspberry Pi](https://www.amazon.com/dp/B07TC2BK1X?psc=1&ref=ppx_yo2_dt_b_product_details)
+- [Clear Case](https://www.amazon.com/dp/B07W72KL1W?psc=1&ref=ppx_yo2_dt_b_product_details)
+- [SD Card](https://www.amazon.com/SanDisk-Ultra-microSDXC-Memory-Adapter/dp/B073JWXGNT/ref=sr_1_6?dchild=1&keywords=raspberry+pi+4+sd+card&qid=1634703971&s=electronics&sr=1-6)
+- [IR Adapter](https://www.amazon.com/dp/B0713SK7RJ?psc=1&ref=ppx_yo2_dt_b_product_details)
+- [USB Wireless Remote](https://www.amazon.com/gp/product/B07NNWRG3B/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+
+## Setting Up the Raspberry PI
+
+1. Install a fresh instance of the "Raspberry Pi OS Lite" image to an SD card which can be found here [here](https://www.raspberrypi.com/software/operating-systems/)
+2. Install lirc through the apt-get package manager
+`sudo apt-get update`
+`sudo apt-get install lirc`
