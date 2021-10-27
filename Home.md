@@ -42,6 +42,7 @@ sudo nano /etc/lirc/hardware.config
 **Set the file's contents to this**
 
 ```
+LIRCD_ARGS=”-–uinput -–listen”
 LOAD_MODULES=true
 DRIVER=”default”
 DEVICE=”/dev/lirc0″
