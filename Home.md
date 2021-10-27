@@ -32,3 +32,18 @@ sudo apt-get install lirc
 dtoverlay=gpio-ir,gpio_pin=18
 dtoverlay=gpio-ir-tx,gpio_pin=17
 ```
+
+6. Create or Update the hardware.config file for LIRC
+
+**Command to Create/Edit the File**
+
+sudo nano /etc/lirc/hardware.config
+
+**Set the file's contents to this**
+
+```
+LOAD_MODULES=true
+DRIVER=”default”
+DEVICE=”/dev/lirc0″
+MODULES=”lirc_rpi”
+```
