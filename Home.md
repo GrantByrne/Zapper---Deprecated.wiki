@@ -58,6 +58,7 @@ MODULES=”lirc_rpi”
 **Update the following lines to these values:**
 
 `driver = default`
+
 `device = /dev/lirc0`
 
 8. Reboot the Pi
