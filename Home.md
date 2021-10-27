@@ -48,3 +48,16 @@ DRIVER=”default”
 DEVICE=”/dev/lirc0″
 MODULES=”lirc_rpi”
 ```
+
+7. Update the configuration file for LIRC
+
+**Command to update the file**
+
+`/etc/lirc/lirc_options.conf`
+
+**Update the following lines to these values:**
+
+`driver = default`
+`device = /dev/lirc0`
+
+8. Reboot the Pi
