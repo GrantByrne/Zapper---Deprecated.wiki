@@ -12,7 +12,7 @@
 
 ## Setting Up the Raspberry Pi
 
-### Get the Basic OS Setup
+### Get the Basic Operating System Setup
 
 1. Install a fresh instance of the "Raspberry Pi OS Lite" image to an SD card which can be found here [here](https://www.raspberrypi.com/software/operating-systems/)
 2. Set up SSH on the PI
