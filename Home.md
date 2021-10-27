@@ -23,6 +23,7 @@ sudo apt-get install lirc
 5. Update the boot config to associate LIRC with the correct GPIO pins
 
 **Command to Edit the File**
+
 `sudo nano /boot/config.txt`
 
 **Add the following lines to the file**
