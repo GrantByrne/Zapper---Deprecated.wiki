@@ -10,17 +10,24 @@
 - [IR Adapter](https://www.amazon.com/dp/B0713SK7RJ?psc=1&ref=ppx_yo2_dt_b_product_details)
 - [USB Wireless Remote](https://www.amazon.com/gp/product/B07NNWRG3B/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
-## Setting Up the Raspberry PI
+## Setting Up the Raspberry Pi
+
+### Get the Basic OS Setup
 
 1. Install a fresh instance of the "Raspberry Pi OS Lite" image to an SD card which can be found here [here](https://www.raspberrypi.com/software/operating-systems/)
 2. Set up SSH on the PI
 3. Set up WIFI on the PI
-4. Install lirc through the apt-get package manager
+
+### Set up LIRC on the Pi
+
+1. Install lirc through the apt-get package manager
+
 ```
 sudo apt-get update
 sudo apt-get install lirc
 ```
-5. Update the boot config to associate LIRC with the correct GPIO pins
+
+2. Update the boot config to associate LIRC with the correct GPIO pins
 
 **Command to Edit the File**
 
@@ -33,7 +40,7 @@ dtoverlay=gpio-ir,gpio_pin=18
 dtoverlay=gpio-ir-tx,gpio_pin=17
 ```
 
-6. Create or Update the hardware.config file for LIRC
+3. Create or Update the hardware.config file for LIRC
 
 **Command to Create/Edit the File**
 
@@ -49,7 +56,7 @@ DEVICE=”/dev/lirc0″
 MODULES=”lirc_rpi”
 ```
 
-7. Update the configuration file for LIRC
+4. Update the configuration file for LIRC
 
 **Command to update the file**
 
@@ -61,4 +68,4 @@ MODULES=”lirc_rpi”
 
 `device = /dev/lirc0`
 
-8. Reboot the Pi
+5. Reboot the Pi
