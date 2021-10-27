@@ -69,3 +69,17 @@ MODULES=”lirc_rpi”
 `device = /dev/lirc0`
 
 5. Reboot the Pi
+
+### Install .Net
+
+`curl -sSL https://dot.net/v1/dotnet-install.sh | bash /dev/stdin --channel Current`
+
+```
+echo 'export DOTNET_ROOT=$HOME/.dotnet' >> ~/.bashrc
+echo 'export PATH=$PATH:$HOME/.dotnet' >> ~/.bashrc
+source ~/.bashrc
+```
+
+**Verify this went as expected with the following command**
+
+`dotnet --version`
